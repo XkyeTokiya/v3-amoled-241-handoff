@@ -94,3 +94,19 @@
 - 倒 L 内拐角圆角 **`R2–R3 mm`**，PCB 外框相对定位板内缩 **`0.5–1.0 mm`**
 - 挂载方式：**`Top Mount`**（`3.50 mm` 叠层，左上 `M1–M4` 悬臂区加固定孔）
 - 重点避让：`LShift (2.25u)` 卫星轴与 `1.80 mm` 内隔墙、右侧 `USB-C`（`0.89 mm` 余量）
+
+---
+
+## 4. 坐标系换算速查（详见 [../../README.md](../../README.md#36-四套坐标系定义与换算公式实测误差-0000-mm)）
+
+> 原点约定：`KiCad (0, 0)` = `SW1 (M1)` 轴座中心（`+X` 右，`+Y` 下，`mm`）；`DXF` 与 `KLE` 原点 = `M1` 外框左上角（`DXF +Y` 上，`KLE +Y` 下且 `1u = 19.05 mm`）；`Blender Deck_Tilted` 原点 = 外壳局部中心（`+Y` 上，`mm`）。
+
+```text
+Blender X = KiCad x − 166.305        KiCad x = Blender X + 166.305
+Blender Y = 47.365 − KiCad y         KiCad y = 47.365 − Blender Y
+DXF X_kicad = X_dxf − 9.525          X_dxf   = KiCad x + 9.525
+DXF Y_kicad = −Y_dxf − 9.525         Y_dxf   = −KiCad y − 9.525
+KiCad x = KLE_cx_u × 19.05 − 9.525   KiCad y = KLE_cy_u × 19.05 − 9.525
+```
+
+- 基准核验：`SW1 = (0, 0)`、`SW79 = (47.244, 95.250)`、`plate_v3_90key_final.dxf` 的 8 个 `Ø2.2 mm` 孔与 `MH1–MH8` 偏差均为 `0.000 mm`；`Edge.Cuts` 相对定位板四边内缩 `0.825–0.836 mm`。

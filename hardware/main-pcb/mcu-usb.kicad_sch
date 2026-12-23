@@ -6751,6 +6751,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C2040"
+			(at 185.42 134.62 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -6803,6 +6812,15 @@
 			)
 		)
 		(property "Description" "16Mbit / 2MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, SOIC-8 (208 mil)"
+			(at 80.01 74.93 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C131025"
 			(at 80.01 74.93 0)
 			(hide yes)
 			(effects
@@ -6873,6 +6891,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C51118"
+			(at 80.01 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -6925,6 +6952,15 @@
 			)
 		)
 		(property "Description" ""
+			(at 294.64 115.57 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C6798314"
 			(at 294.64 115.57 0)
 			(hide yes)
 			(effects
@@ -6995,6 +7031,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C2827654"
+			(at 364.49 59.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7047,6 +7092,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 364.49 100.33 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160404"
 			(at 364.49 100.33 0)
 			(hide yes)
 			(effects
@@ -7115,6 +7169,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C160404"
+			(at 364.49 139.7 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7175,6 +7238,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C160404"
+			(at 364.49 180.34 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7188,7 +7260,7 @@
 		(lib_id "Connector_Generic:Conn_01x03")
 		(at 364.49 219.71 0)
 		(unit 1)
-		(in_bom yes)
+		(in_bom no)
 		(on_board yes)
 		(dnp yes)
 		(uuid "580937bf-d4a7-4cc2-a6ee-80e6dfd8f785")
@@ -7227,6 +7299,15 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 364.49 219.71 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C160403"
 			(at 364.49 219.71 0)
 			(hide yes)
 			(effects
@@ -7379,6 +7460,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C9002"
+			(at 80.01 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7463,6 +7553,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C9002"
+			(at 294.64 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7516,6 +7615,15 @@
 			)
 		)
 		(property "Description" "Push button switch, generic, two pins"
+			(at 80.01 214.63 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C318884"
 			(at 80.01 214.63 0)
 			(hide yes)
 			(effects
@@ -7585,6 +7693,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C318884"
+			(at 80.01 245.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7637,6 +7754,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 240.03 105.41 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25190"
 			(at 240.03 105.41 0)
 			(hide yes)
 			(effects
@@ -7705,6 +7831,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25190"
+			(at 240.03 115.57 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7757,6 +7892,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 115.57 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 115.57 124.46 0)
 			(hide yes)
 			(effects
@@ -7825,6 +7969,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 115.57 245.11 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7885,6 +8038,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C23138"
+			(at 115.57 224.79 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -7937,6 +8099,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 54.61 165.1 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25804"
 			(at 54.61 165.1 0)
 			(hide yes)
 			(effects
@@ -8007,6 +8178,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 39.37 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8061,6 +8241,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 59.69 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C15849"
 			(at 59.69 35.56 0)
 			(hide yes)
 			(effects
@@ -8131,6 +8320,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 80.01 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8185,6 +8383,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 100.33 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 100.33 35.56 0)
 			(hide yes)
 			(effects
@@ -8255,6 +8462,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 119.38 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8309,6 +8525,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 139.7 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 139.7 35.56 0)
 			(hide yes)
 			(effects
@@ -8379,6 +8604,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 160.02 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8433,6 +8667,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 180.34 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 180.34 35.56 0)
 			(hide yes)
 			(effects
@@ -8503,6 +8746,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 199.39 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8557,6 +8809,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 219.71 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 219.71 35.56 0)
 			(hide yes)
 			(effects
@@ -8627,6 +8888,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 240.03 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8681,6 +8951,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 39.37 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 39.37 190.5 0)
 			(hide yes)
 			(effects
@@ -8751,6 +9030,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C19702"
+			(at 115.57 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8805,6 +9093,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 39.37 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1658"
 			(at 39.37 124.46 0)
 			(hide yes)
 			(effects
@@ -8875,6 +9172,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1658"
+			(at 54.61 124.46 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -8929,6 +9235,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 255.27 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1658"
 			(at 255.27 190.5 0)
 			(hide yes)
 			(effects
@@ -8999,6 +9314,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1658"
+			(at 270.51 190.5 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -9053,6 +9377,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 260.35 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 260.35 35.56 0)
 			(hide yes)
 			(effects
@@ -9123,6 +9456,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 279.4 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -9177,6 +9519,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 299.72 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C19702"
 			(at 299.72 35.56 0)
 			(hide yes)
 			(effects
@@ -9247,6 +9598,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 320.04 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -9309,6 +9669,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C15849"
+			(at 340.36 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -9363,6 +9732,15 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 359.41 35.56 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
 			(at 359.41 35.56 0)
 			(hide yes)
 			(effects
@@ -9553,6 +9931,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C21190"
+			(at 342.9 142.24 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "v3_amoled_90key"
 				(path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/3bac43e2-926f-4da0-a0c3-1304b0232e3c"
@@ -9605,6 +9992,15 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 342.9 149.86 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21190"
 			(at 342.9 149.86 0)
 			(hide yes)
 			(effects

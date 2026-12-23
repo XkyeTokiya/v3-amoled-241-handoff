@@ -292,7 +292,9 @@
 
 (property "Sim.Device" "D" (at 31.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 31.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f0a6d4f0-80bc-4bec-8f90-3dc995a56210")) (pin "2" (uuid "7372591e-7140-481b-8011-3eb86f375de8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D1") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 31.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 31.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f0a6d4f0-80bc-4bec-8f90-3dc995a56210")) (pin "2" (uuid "7372591e-7140-481b-8011-3eb86f375de8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D1") (unit 1))))) 
 
 (wire (pts 
 
@@ -358,7 +360,9 @@
 
 (property "Sim.Device" "D" (at 44.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 44.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "546a539e-9da3-4d52-ae86-7b24383239c2")) (pin "2" (uuid "e18813ee-0cb4-400f-ae94-2bd354e68467")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D2") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 44.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 44.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "546a539e-9da3-4d52-ae86-7b24383239c2")) (pin "2" (uuid "e18813ee-0cb4-400f-ae94-2bd354e68467")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D2") (unit 1))))) 
 
 (wire (pts 
 
@@ -422,7 +426,9 @@
 
 (property "Sim.Device" "D" (at 57.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 57.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "26dd8c67-e3f4-4a00-baea-86279d4912e1")) (pin "2" (uuid "273305db-7d45-4614-b184-acf5cae10a21")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D3") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 57.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 57.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "26dd8c67-e3f4-4a00-baea-86279d4912e1")) (pin "2" (uuid "273305db-7d45-4614-b184-acf5cae10a21")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D3") (unit 1))))) 
 
 (wire (pts 
 
@@ -486,7 +492,9 @@
 
 (property "Sim.Device" "D" (at 69.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 69.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bbfa0be3-a3ec-4a1a-82f8-b4c3bae605f6")) (pin "2" (uuid "8eaee981-0afd-40a1-87de-1ffe06e76110")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D4") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 69.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 69.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bbfa0be3-a3ec-4a1a-82f8-b4c3bae605f6")) (pin "2" (uuid "8eaee981-0afd-40a1-87de-1ffe06e76110")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D4") (unit 1))))) 
 
 (wire (pts 
 
@@ -550,7 +558,9 @@
 
 (property "Sim.Device" "D" (at 82.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 82.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "047467a7-0e3a-4440-861c-6757bd421b6d")) (pin "2" (uuid "55a348da-c882-416d-9e2b-f00cb5c4ad04")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D5") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 82.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 82.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "047467a7-0e3a-4440-861c-6757bd421b6d")) (pin "2" (uuid "55a348da-c882-416d-9e2b-f00cb5c4ad04")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D5") (unit 1))))) 
 
 (wire (pts 
 
@@ -614,7 +624,9 @@
 
 (property "Sim.Device" "D" (at 95.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 95.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1d847e81-7ac1-483a-ad51-2cb4ab04e95f")) (pin "2" (uuid "c42705fa-a11c-4082-a34e-e4f8d88a1367")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D6") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 95.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 95.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1d847e81-7ac1-483a-ad51-2cb4ab04e95f")) (pin "2" (uuid "c42705fa-a11c-4082-a34e-e4f8d88a1367")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D6") (unit 1))))) 
 
 (wire (pts 
 
@@ -678,7 +690,9 @@
 
 (property "Sim.Device" "D" (at 107.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 107.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2e201f2b-afa1-4fa1-b427-8db75a67cd65")) (pin "2" (uuid "173f6000-a04e-4121-8c2c-0b1c0de9563e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D7") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 107.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 107.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2e201f2b-afa1-4fa1-b427-8db75a67cd65")) (pin "2" (uuid "173f6000-a04e-4121-8c2c-0b1c0de9563e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D7") (unit 1))))) 
 
 (wire (pts 
 
@@ -742,7 +756,9 @@
 
 (property "Sim.Device" "D" (at 120.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 120.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "79f1f75d-23d5-4216-8c19-93803170b785")) (pin "2" (uuid "1293a117-2ad0-46b9-b376-c84b98dce4df")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D8") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 120.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 120.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "79f1f75d-23d5-4216-8c19-93803170b785")) (pin "2" (uuid "1293a117-2ad0-46b9-b376-c84b98dce4df")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D8") (unit 1))))) 
 
 (wire (pts 
 
@@ -806,7 +822,9 @@
 
 (property "Sim.Device" "D" (at 133.35 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 133.35 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "87d482e5-f820-4d3d-8576-c7992846e32c")) (pin "2" (uuid "46e9d69f-d113-420b-b367-080b06ab416c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D9") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 133.35 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 133.35 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "87d482e5-f820-4d3d-8576-c7992846e32c")) (pin "2" (uuid "46e9d69f-d113-420b-b367-080b06ab416c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D9") (unit 1))))) 
 
 (wire (pts 
 
@@ -870,7 +888,9 @@
 
 (property "Sim.Device" "D" (at 146.05 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 146.05 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "347d1625-037a-4a81-bda7-a4850e625649")) (pin "2" (uuid "fbea2050-6f96-4d17-918b-4eb7edbe7392")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D10") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 146.05 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 146.05 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "347d1625-037a-4a81-bda7-a4850e625649")) (pin "2" (uuid "fbea2050-6f96-4d17-918b-4eb7edbe7392")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D10") (unit 1))))) 
 
 (wire (pts 
 
@@ -934,7 +954,9 @@
 
 (property "Sim.Device" "D" (at 158.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 158.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f7fac510-4cb3-469b-8d06-0ff606d92047")) (pin "2" (uuid "c2f9bb46-0824-44ab-bdb6-4795befd46ac")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D11") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 158.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 158.75 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f7fac510-4cb3-469b-8d06-0ff606d92047")) (pin "2" (uuid "c2f9bb46-0824-44ab-bdb6-4795befd46ac")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D11") (unit 1))))) 
 
 (wire (pts 
 
@@ -998,7 +1020,9 @@
 
 (property "Sim.Device" "D" (at 171.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 171.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5a3d0a9e-2d2a-463c-bb48-c9c915963ee0")) (pin "2" (uuid "571a72d9-1fd9-4fdb-8178-4bb7916bea77")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D12") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 171.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 171.45 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5a3d0a9e-2d2a-463c-bb48-c9c915963ee0")) (pin "2" (uuid "571a72d9-1fd9-4fdb-8178-4bb7916bea77")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D12") (unit 1))))) 
 
 (wire (pts 
 
@@ -1062,7 +1086,9 @@
 
 (property "Sim.Device" "D" (at 184.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 184.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a85a4a44-f6d1-4b8f-83bd-2f70d3b44f48")) (pin "2" (uuid "c2bd4a51-0766-41fa-8300-0fa800629a43")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D13") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 184.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 184.15 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a85a4a44-f6d1-4b8f-83bd-2f70d3b44f48")) (pin "2" (uuid "c2bd4a51-0766-41fa-8300-0fa800629a43")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D13") (unit 1))))) 
 
 (wire (pts 
 
@@ -1126,7 +1152,9 @@
 
 (property "Sim.Device" "D" (at 196.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 196.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e2634840-c6db-4a11-b803-dd46977e5d87")) (pin "2" (uuid "86303368-860f-4e95-abf2-e04f77498eb2")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D14") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 196.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 196.85 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e2634840-c6db-4a11-b803-dd46977e5d87")) (pin "2" (uuid "86303368-860f-4e95-abf2-e04f77498eb2")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D14") (unit 1))))) 
 
 (wire (pts 
 
@@ -1190,7 +1218,9 @@
 
 (property "Sim.Device" "D" (at 209.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 209.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "be4e77d1-f666-40f2-a334-199c8d16ab6a")) (pin "2" (uuid "d3e813e6-f4a9-42ab-bd65-415a03b43baf")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D15") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 209.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 209.55 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "be4e77d1-f666-40f2-a334-199c8d16ab6a")) (pin "2" (uuid "d3e813e6-f4a9-42ab-bd65-415a03b43baf")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D15") (unit 1))))) 
 
 (wire (pts 
 
@@ -1254,7 +1284,9 @@
 
 (property "Sim.Device" "D" (at 222.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 222.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b7a047f8-cb93-4efe-b142-93bf8dfab58f")) (pin "2" (uuid "be857af5-f28f-4468-adc6-ecfb10b45e57")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D16") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 222.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 222.25 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b7a047f8-cb93-4efe-b142-93bf8dfab58f")) (pin "2" (uuid "be857af5-f28f-4468-adc6-ecfb10b45e57")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D16") (unit 1))))) 
 
 (wire (pts 
 
@@ -1318,7 +1350,9 @@
 
 (property "Sim.Device" "D" (at 234.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 234.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "321e65e6-cb7a-4252-962f-c7d6289993fc")) (pin "2" (uuid "02b21055-1516-4245-8a61-4dc6481e6827")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D17") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 234.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 234.95 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "321e65e6-cb7a-4252-962f-c7d6289993fc")) (pin "2" (uuid "02b21055-1516-4245-8a61-4dc6481e6827")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D17") (unit 1))))) 
 
 (wire (pts 
 
@@ -1382,7 +1416,9 @@
 
 (property "Sim.Device" "D" (at 247.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 247.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "872693dd-70d0-4cc3-90b1-2a4a42c97a9b")) (pin "2" (uuid "be5ab6de-d2a2-47ed-94be-08f3e0a7b5bf")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D18") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 247.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 247.65 31.75 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "872693dd-70d0-4cc3-90b1-2a4a42c97a9b")) (pin "2" (uuid "be5ab6de-d2a2-47ed-94be-08f3e0a7b5bf")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D18") (unit 1))))) 
 
 (wire (pts 
 
@@ -1444,7 +1480,9 @@
 
 (property "Sim.Device" "D" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "49d0e32b-4f97-427a-963d-35444e3871fd")) (pin "2" (uuid "cebb8e6c-7440-411c-87e1-af3a8e984e64")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D19") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 31.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "49d0e32b-4f97-427a-963d-35444e3871fd")) (pin "2" (uuid "cebb8e6c-7440-411c-87e1-af3a8e984e64")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D19") (unit 1))))) 
 
 (wire (pts 
 
@@ -1508,7 +1546,9 @@
 
 (property "Sim.Device" "D" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c45596d5-7423-429d-9ea0-16557ad0bdd2")) (pin "2" (uuid "c0282a07-0769-4c5d-94ce-dc2791e46cd1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D20") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 44.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c45596d5-7423-429d-9ea0-16557ad0bdd2")) (pin "2" (uuid "c0282a07-0769-4c5d-94ce-dc2791e46cd1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D20") (unit 1))))) 
 
 (wire (pts 
 
@@ -1570,7 +1610,9 @@
 
 (property "Sim.Device" "D" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4afb464b-c044-4ec1-9bf1-9cf36b772a5c")) (pin "2" (uuid "7b89b88b-879b-412a-8e03-a3d18be8e1b1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D21") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 57.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4afb464b-c044-4ec1-9bf1-9cf36b772a5c")) (pin "2" (uuid "7b89b88b-879b-412a-8e03-a3d18be8e1b1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D21") (unit 1))))) 
 
 (wire (pts 
 
@@ -1632,7 +1674,9 @@
 
 (property "Sim.Device" "D" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9122c55f-9441-43aa-89bf-ad6c0e9063ea")) (pin "2" (uuid "0f480c33-20c8-4fcc-ad65-91cd6e8c798b")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D22") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 69.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9122c55f-9441-43aa-89bf-ad6c0e9063ea")) (pin "2" (uuid "0f480c33-20c8-4fcc-ad65-91cd6e8c798b")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D22") (unit 1))))) 
 
 (wire (pts 
 
@@ -1694,7 +1738,9 @@
 
 (property "Sim.Device" "D" (at 82.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 82.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cafe44ef-4c98-4917-bfea-791b97147ae7")) (pin "2" (uuid "ea60eeee-7d93-4102-a6de-740c074881fe")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D23") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 82.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 82.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cafe44ef-4c98-4917-bfea-791b97147ae7")) (pin "2" (uuid "ea60eeee-7d93-4102-a6de-740c074881fe")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D23") (unit 1))))) 
 
 (wire (pts 
 
@@ -1756,7 +1802,9 @@
 
 (property "Sim.Device" "D" (at 95.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 95.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5d324cc3-40ae-4a9d-b813-8185e5234305")) (pin "2" (uuid "f32f8f06-4b79-4a45-b032-741b9cc53249")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D24") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 95.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 95.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5d324cc3-40ae-4a9d-b813-8185e5234305")) (pin "2" (uuid "f32f8f06-4b79-4a45-b032-741b9cc53249")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D24") (unit 1))))) 
 
 (wire (pts 
 
@@ -1818,7 +1866,9 @@
 
 (property "Sim.Device" "D" (at 107.95 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 107.95 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "be551de8-3cfe-4534-ae7f-3f7ae01414cc")) (pin "2" (uuid "1696e7b2-1e8e-4de8-a751-da33d62204d3")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D25") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 107.95 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 107.95 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "be551de8-3cfe-4534-ae7f-3f7ae01414cc")) (pin "2" (uuid "1696e7b2-1e8e-4de8-a751-da33d62204d3")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D25") (unit 1))))) 
 
 (wire (pts 
 
@@ -1880,7 +1930,9 @@
 
 (property "Sim.Device" "D" (at 120.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 120.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5e88e238-f88d-4416-90e6-93be7321479c")) (pin "2" (uuid "c2902b16-e17a-4e68-946b-fe68e6730a84")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D26") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 120.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 120.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5e88e238-f88d-4416-90e6-93be7321479c")) (pin "2" (uuid "c2902b16-e17a-4e68-946b-fe68e6730a84")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D26") (unit 1))))) 
 
 (wire (pts 
 
@@ -1942,7 +1994,9 @@
 
 (property "Sim.Device" "D" (at 133.35 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 133.35 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ceee695a-d708-477f-a963-9c05290b1930")) (pin "2" (uuid "250c0373-0e33-4426-acf8-4f932aa722dc")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D27") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 133.35 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 133.35 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ceee695a-d708-477f-a963-9c05290b1930")) (pin "2" (uuid "250c0373-0e33-4426-acf8-4f932aa722dc")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D27") (unit 1))))) 
 
 (wire (pts 
 
@@ -2004,7 +2058,9 @@
 
 (property "Sim.Device" "D" (at 146.05 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 146.05 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "490dd7aa-5bca-4679-a680-341434e75c29")) (pin "2" (uuid "f80e9926-c321-449b-8e83-d440c1296c40")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D28") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 146.05 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 146.05 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "490dd7aa-5bca-4679-a680-341434e75c29")) (pin "2" (uuid "f80e9926-c321-449b-8e83-d440c1296c40")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D28") (unit 1))))) 
 
 (wire (pts 
 
@@ -2066,7 +2122,9 @@
 
 (property "Sim.Device" "D" (at 158.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 158.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "549ae504-7eed-4b81-9b27-09a3bf3a3f7e")) (pin "2" (uuid "788614f1-c13c-4412-bf21-7b78fde4c082")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D29") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 158.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 158.75 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "549ae504-7eed-4b81-9b27-09a3bf3a3f7e")) (pin "2" (uuid "788614f1-c13c-4412-bf21-7b78fde4c082")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D29") (unit 1))))) 
 
 (wire (pts 
 
@@ -2128,7 +2186,9 @@
 
 (property "Sim.Device" "D" (at 171.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 171.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cc08f699-1a42-4a29-8a03-1c199c6aa918")) (pin "2" (uuid "c1e02923-8349-4449-89fe-b6414f2824a6")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D30") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 171.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 171.45 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cc08f699-1a42-4a29-8a03-1c199c6aa918")) (pin "2" (uuid "c1e02923-8349-4449-89fe-b6414f2824a6")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D30") (unit 1))))) 
 
 (wire (pts 
 
@@ -2190,7 +2250,9 @@
 
 (property "Sim.Device" "D" (at 184.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 184.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2ebd4c90-bb89-412a-a2f5-b22d21cb8fb9")) (pin "2" (uuid "a8558bc6-4ef9-4bf2-b01d-f268822d3575")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D31") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 184.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 184.15 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2ebd4c90-bb89-412a-a2f5-b22d21cb8fb9")) (pin "2" (uuid "a8558bc6-4ef9-4bf2-b01d-f268822d3575")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D31") (unit 1))))) 
 
 (wire (pts 
 
@@ -2252,7 +2314,9 @@
 
 (property "Sim.Device" "D" (at 196.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 196.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e7888f50-f7ae-4786-98af-98333d6d7653")) (pin "2" (uuid "ca852196-d8c9-47e8-9878-35b557de526d")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D32") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 196.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 196.85 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e7888f50-f7ae-4786-98af-98333d6d7653")) (pin "2" (uuid "ca852196-d8c9-47e8-9878-35b557de526d")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D32") (unit 1))))) 
 
 (wire (pts 
 
@@ -2314,7 +2378,9 @@
 
 (property "Sim.Device" "D" (at 209.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 209.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "22a5a8bd-c097-43b8-8496-9292cbeeffd3")) (pin "2" (uuid "41e939d5-b9b9-4dcf-8a47-8daaa235ee61")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D33") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 209.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 209.55 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "22a5a8bd-c097-43b8-8496-9292cbeeffd3")) (pin "2" (uuid "41e939d5-b9b9-4dcf-8a47-8daaa235ee61")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D33") (unit 1))))) 
 
 (wire (pts 
 
@@ -2376,7 +2442,9 @@
 
 (property "Sim.Device" "D" (at 222.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 222.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6565bd45-d26f-4769-b184-286336c07798")) (pin "2" (uuid "e93d4ab6-3a4f-43f7-81c5-84a7d980e485")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D34") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 222.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 222.25 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6565bd45-d26f-4769-b184-286336c07798")) (pin "2" (uuid "e93d4ab6-3a4f-43f7-81c5-84a7d980e485")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D34") (unit 1))))) 
 
 (wire (pts 
 
@@ -2438,7 +2506,9 @@
 
 (property "Sim.Device" "D" (at 247.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 247.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "81a112da-54f8-46c3-adf9-814de92e77cc")) (pin "2" (uuid "98860659-84d7-4eaf-97fa-45cd4e06802f")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D35") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 247.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 247.65 52.07 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "81a112da-54f8-46c3-adf9-814de92e77cc")) (pin "2" (uuid "98860659-84d7-4eaf-97fa-45cd4e06802f")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D35") (unit 1))))) 
 
 (wire (pts 
 
@@ -2500,7 +2570,9 @@
 
 (property "Sim.Device" "D" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2ab7c98a-db34-4dfb-b3b0-abe470a8afda")) (pin "2" (uuid "22b5747c-d0fc-4d1c-b4ed-8850f7b36e30")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D36") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 57.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "2ab7c98a-db34-4dfb-b3b0-abe470a8afda")) (pin "2" (uuid "22b5747c-d0fc-4d1c-b4ed-8850f7b36e30")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D36") (unit 1))))) 
 
 (wire (pts 
 
@@ -2564,7 +2636,9 @@
 
 (property "Sim.Device" "D" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d8791489-011a-4628-8d3e-3be583140e8a")) (pin "2" (uuid "e5fde6f6-908a-470e-819e-1c330db8bd8a")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D37") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 69.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "d8791489-011a-4628-8d3e-3be583140e8a")) (pin "2" (uuid "e5fde6f6-908a-470e-819e-1c330db8bd8a")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D37") (unit 1))))) 
 
 (wire (pts 
 
@@ -2626,7 +2700,9 @@
 
 (property "Sim.Device" "D" (at 82.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 82.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0dd1f19b-0602-4e89-8d9d-babdfde36bd1")) (pin "2" (uuid "ce2fa6d0-72cb-401c-b30a-c092799f36b1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D38") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 82.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 82.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0dd1f19b-0602-4e89-8d9d-babdfde36bd1")) (pin "2" (uuid "ce2fa6d0-72cb-401c-b30a-c092799f36b1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D38") (unit 1))))) 
 
 (wire (pts 
 
@@ -2688,7 +2764,9 @@
 
 (property "Sim.Device" "D" (at 95.25 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 95.25 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "383b43c0-5eba-40f0-b182-0030e1541b2e")) (pin "2" (uuid "31e865d0-e050-4978-aec1-028d1daa78c5")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D39") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 95.25 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 95.25 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "383b43c0-5eba-40f0-b182-0030e1541b2e")) (pin "2" (uuid "31e865d0-e050-4978-aec1-028d1daa78c5")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D39") (unit 1))))) 
 
 (wire (pts 
 
@@ -2750,7 +2828,9 @@
 
 (property "Sim.Device" "D" (at 107.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 107.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9a9fe3e0-ca7d-4c17-b11e-701523a38030")) (pin "2" (uuid "490cf56f-a6c0-49ac-abc9-023df401cc7e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D40") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 107.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 107.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "9a9fe3e0-ca7d-4c17-b11e-701523a38030")) (pin "2" (uuid "490cf56f-a6c0-49ac-abc9-023df401cc7e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D40") (unit 1))))) 
 
 (wire (pts 
 
@@ -2812,7 +2892,9 @@
 
 (property "Sim.Device" "D" (at 120.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 120.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e2d9f850-3197-4ae7-8c8b-3f2b133c563b")) (pin "2" (uuid "f2a217ba-ad4b-443c-a0b6-6a2d721cb017")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D41") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 120.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 120.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e2d9f850-3197-4ae7-8c8b-3f2b133c563b")) (pin "2" (uuid "f2a217ba-ad4b-443c-a0b6-6a2d721cb017")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D41") (unit 1))))) 
 
 (wire (pts 
 
@@ -2874,7 +2956,9 @@
 
 (property "Sim.Device" "D" (at 133.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 133.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a2bde7cf-a889-4c08-b937-ba83a44488c4")) (pin "2" (uuid "e2aded08-d711-4d2f-b77e-7b77b231869c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D42") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 133.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 133.35 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a2bde7cf-a889-4c08-b937-ba83a44488c4")) (pin "2" (uuid "e2aded08-d711-4d2f-b77e-7b77b231869c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D42") (unit 1))))) 
 
 (wire (pts 
 
@@ -2936,7 +3020,9 @@
 
 (property "Sim.Device" "D" (at 146.05 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 146.05 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b6519017-fec4-4879-9b52-7bdd40d4e05e")) (pin "2" (uuid "ae51b2f0-45e2-4141-bf97-f75dd7c0273c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D43") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 146.05 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 146.05 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b6519017-fec4-4879-9b52-7bdd40d4e05e")) (pin "2" (uuid "ae51b2f0-45e2-4141-bf97-f75dd7c0273c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D43") (unit 1))))) 
 
 (wire (pts 
 
@@ -2998,7 +3084,9 @@
 
 (property "Sim.Device" "D" (at 158.75 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 158.75 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "13c5d1c1-eb63-4bfb-aac9-ec6866a259d5")) (pin "2" (uuid "850516d8-9c09-4643-b2d3-c6b3104a25af")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D44") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 158.75 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 158.75 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "13c5d1c1-eb63-4bfb-aac9-ec6866a259d5")) (pin "2" (uuid "850516d8-9c09-4643-b2d3-c6b3104a25af")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D44") (unit 1))))) 
 
 (wire (pts 
 
@@ -3060,7 +3148,9 @@
 
 (property "Sim.Device" "D" (at 171.45 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 171.45 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0cd5ad7f-9e36-48e1-b4d2-55963bd01aef")) (pin "2" (uuid "06c40492-ac9d-4368-81ff-d420d38d7b0d")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D45") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 171.45 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 171.45 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0cd5ad7f-9e36-48e1-b4d2-55963bd01aef")) (pin "2" (uuid "06c40492-ac9d-4368-81ff-d420d38d7b0d")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D45") (unit 1))))) 
 
 (wire (pts 
 
@@ -3122,7 +3212,9 @@
 
 (property "Sim.Device" "D" (at 184.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 184.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "17448f48-f6b6-4767-89ba-28ed8d1f809b")) (pin "2" (uuid "0d9640e6-af4f-4ec3-8dfa-9ad6460ab5ea")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D46") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 184.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 184.15 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "17448f48-f6b6-4767-89ba-28ed8d1f809b")) (pin "2" (uuid "0d9640e6-af4f-4ec3-8dfa-9ad6460ab5ea")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D46") (unit 1))))) 
 
 (wire (pts 
 
@@ -3184,7 +3276,9 @@
 
 (property "Sim.Device" "D" (at 196.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 196.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a9030502-fdbf-4494-a9a3-c036da3542f8")) (pin "2" (uuid "4ae8194d-8612-4076-aa1c-8021f80ed84e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D47") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 196.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 196.85 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "a9030502-fdbf-4494-a9a3-c036da3542f8")) (pin "2" (uuid "4ae8194d-8612-4076-aa1c-8021f80ed84e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D47") (unit 1))))) 
 
 (wire (pts 
 
@@ -3246,7 +3340,9 @@
 
 (property "Sim.Device" "D" (at 209.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 209.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "60ce8bb4-34f7-4e23-9066-23a74ea5df05")) (pin "2" (uuid "5cc86cc3-16b4-4283-8bc8-e8aae1936be0")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D48") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 209.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 209.55 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "60ce8bb4-34f7-4e23-9066-23a74ea5df05")) (pin "2" (uuid "5cc86cc3-16b4-4283-8bc8-e8aae1936be0")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D48") (unit 1))))) 
 
 (wire (pts 
 
@@ -3308,7 +3404,9 @@
 
 (property "Sim.Device" "D" (at 234.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 234.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cc7fbec3-d469-4c5b-b69c-5ad62d6139ca")) (pin "2" (uuid "750d86a2-d180-4dbb-bb74-51e8f53aafb2")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D49") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 234.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 234.95 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "cc7fbec3-d469-4c5b-b69c-5ad62d6139ca")) (pin "2" (uuid "750d86a2-d180-4dbb-bb74-51e8f53aafb2")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D49") (unit 1))))) 
 
 (wire (pts 
 
@@ -3370,7 +3468,9 @@
 
 (property "Sim.Device" "D" (at 247.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 247.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4c560cf7-035d-40e6-89e8-acc383919d0a")) (pin "2" (uuid "96b9e8c3-6f9d-4dc5-8a14-3526a6882532")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D50") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 247.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 247.65 72.39 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4c560cf7-035d-40e6-89e8-acc383919d0a")) (pin "2" (uuid "96b9e8c3-6f9d-4dc5-8a14-3526a6882532")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D50") (unit 1))))) 
 
 (wire (pts 
 
@@ -3432,7 +3532,9 @@
 
 (property "Sim.Device" "D" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0e6baed6-11ab-462d-affc-edce47d31994")) (pin "2" (uuid "12e8c637-5b11-4f01-9d77-3693827f6bf8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D51") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 57.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0e6baed6-11ab-462d-affc-edce47d31994")) (pin "2" (uuid "12e8c637-5b11-4f01-9d77-3693827f6bf8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D51") (unit 1))))) 
 
 (wire (pts 
 
@@ -3496,7 +3598,9 @@
 
 (property "Sim.Device" "D" (at 82.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 82.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f030d16d-bad6-4fc0-8a79-9306bada063e")) (pin "2" (uuid "2b135870-3d83-4ce9-8d0f-c2fff602b9eb")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D52") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 82.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 82.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "f030d16d-bad6-4fc0-8a79-9306bada063e")) (pin "2" (uuid "2b135870-3d83-4ce9-8d0f-c2fff602b9eb")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D52") (unit 1))))) 
 
 (wire (pts 
 
@@ -3558,7 +3662,9 @@
 
 (property "Sim.Device" "D" (at 95.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 95.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4152d5b7-193b-4fff-8202-619025394a2a")) (pin "2" (uuid "674ff61e-dab5-4c10-a5f4-a8130e393004")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D53") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 95.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 95.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "4152d5b7-193b-4fff-8202-619025394a2a")) (pin "2" (uuid "674ff61e-dab5-4c10-a5f4-a8130e393004")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D53") (unit 1))))) 
 
 (wire (pts 
 
@@ -3620,7 +3726,9 @@
 
 (property "Sim.Device" "D" (at 107.95 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 107.95 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7bcbd169-202a-433e-90dd-993b7986cab1")) (pin "2" (uuid "08e6baeb-7841-4870-ae11-e90841f489dc")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D54") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 107.95 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 107.95 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "7bcbd169-202a-433e-90dd-993b7986cab1")) (pin "2" (uuid "08e6baeb-7841-4870-ae11-e90841f489dc")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D54") (unit 1))))) 
 
 (wire (pts 
 
@@ -3682,7 +3790,9 @@
 
 (property "Sim.Device" "D" (at 120.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 120.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "160da932-8660-4afb-a5ca-92d167295453")) (pin "2" (uuid "7de8e118-1bd7-43aa-b917-3fda4c2ec771")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D55") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 120.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 120.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "160da932-8660-4afb-a5ca-92d167295453")) (pin "2" (uuid "7de8e118-1bd7-43aa-b917-3fda4c2ec771")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D55") (unit 1))))) 
 
 (wire (pts 
 
@@ -3744,7 +3854,9 @@
 
 (property "Sim.Device" "D" (at 133.35 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 133.35 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c9244fe1-2ab9-4b60-9cf2-4dc6365a863e")) (pin "2" (uuid "545ac6cc-8601-4c78-bca6-a3b8a1ef792d")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D56") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 133.35 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 133.35 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c9244fe1-2ab9-4b60-9cf2-4dc6365a863e")) (pin "2" (uuid "545ac6cc-8601-4c78-bca6-a3b8a1ef792d")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D56") (unit 1))))) 
 
 (wire (pts 
 
@@ -3806,7 +3918,9 @@
 
 (property "Sim.Device" "D" (at 146.05 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 146.05 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e48fa8b9-b8fe-4434-8747-5401b73467c2")) (pin "2" (uuid "9895468d-4b19-4b8c-9638-46ae9075bc2c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D57") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 146.05 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 146.05 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e48fa8b9-b8fe-4434-8747-5401b73467c2")) (pin "2" (uuid "9895468d-4b19-4b8c-9638-46ae9075bc2c")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D57") (unit 1))))) 
 
 (wire (pts 
 
@@ -3868,7 +3982,9 @@
 
 (property "Sim.Device" "D" (at 158.75 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 158.75 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5afe7cae-7d6a-4770-910d-d6581756e1df")) (pin "2" (uuid "69f75c2a-79d5-4ab0-aad0-4b182d54da67")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D58") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 158.75 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 158.75 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "5afe7cae-7d6a-4770-910d-d6581756e1df")) (pin "2" (uuid "69f75c2a-79d5-4ab0-aad0-4b182d54da67")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D58") (unit 1))))) 
 
 (wire (pts 
 
@@ -3930,7 +4046,9 @@
 
 (property "Sim.Device" "D" (at 171.45 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 171.45 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "15ed84ea-c50f-4c42-a983-98f3e3cfc643")) (pin "2" (uuid "cb2e19b6-6c66-4388-a200-8d63ea4db3f8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D59") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 171.45 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 171.45 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "15ed84ea-c50f-4c42-a983-98f3e3cfc643")) (pin "2" (uuid "cb2e19b6-6c66-4388-a200-8d63ea4db3f8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D59") (unit 1))))) 
 
 (wire (pts 
 
@@ -3992,7 +4110,9 @@
 
 (property "Sim.Device" "D" (at 184.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 184.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b7ce92ec-a632-46a8-9ab3-39cf3fac8c67")) (pin "2" (uuid "988fd68c-8562-4043-95cd-7dd68edc08ea")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D60") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 184.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 184.15 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b7ce92ec-a632-46a8-9ab3-39cf3fac8c67")) (pin "2" (uuid "988fd68c-8562-4043-95cd-7dd68edc08ea")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D60") (unit 1))))) 
 
 (wire (pts 
 
@@ -4054,7 +4174,9 @@
 
 (property "Sim.Device" "D" (at 196.85 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 196.85 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1a5feaaa-b477-4f1f-bb72-f477a3de1f92")) (pin "2" (uuid "f53df80b-5b74-4f26-9bf2-2007d5407cf1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D61") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 196.85 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 196.85 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "1a5feaaa-b477-4f1f-bb72-f477a3de1f92")) (pin "2" (uuid "f53df80b-5b74-4f26-9bf2-2007d5407cf1")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D61") (unit 1))))) 
 
 (wire (pts 
 
@@ -4116,7 +4238,9 @@
 
 (property "Sim.Device" "D" (at 209.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 209.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bf8343c3-a684-485b-821b-98c11256fba4")) (pin "2" (uuid "ee73214b-4662-4406-8683-28e93c4d6511")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D62") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 209.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 209.55 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bf8343c3-a684-485b-821b-98c11256fba4")) (pin "2" (uuid "ee73214b-4662-4406-8683-28e93c4d6511")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D62") (unit 1))))) 
 
 (wire (pts 
 
@@ -4178,7 +4302,9 @@
 
 (property "Sim.Device" "D" (at 222.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 222.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "56b9f0b1-1cce-4854-90d4-b5bdcecf210a")) (pin "2" (uuid "c17c645a-0886-4835-8cad-e0f47d92d21b")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D63") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 222.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 222.25 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "56b9f0b1-1cce-4854-90d4-b5bdcecf210a")) (pin "2" (uuid "c17c645a-0886-4835-8cad-e0f47d92d21b")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D63") (unit 1))))) 
 
 (wire (pts 
 
@@ -4240,7 +4366,9 @@
 
 (property "Sim.Device" "D" (at 247.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 247.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b20bd6a5-92a4-4d93-8dc6-59d25f09f246")) (pin "2" (uuid "89fee40b-77a5-4ca6-b873-1f9588281ede")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D64") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 247.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 247.65 92.71 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "b20bd6a5-92a4-4d93-8dc6-59d25f09f246")) (pin "2" (uuid "89fee40b-77a5-4ca6-b873-1f9588281ede")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D64") (unit 1))))) 
 
 (wire (pts 
 
@@ -4302,7 +4430,9 @@
 
 (property "Sim.Device" "D" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "be824e9b-aca8-4742-8352-2175054b5d24")) (pin "2" (uuid "a9e22de3-df40-4da9-b387-d3fba31a2253")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D65") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 57.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "be824e9b-aca8-4742-8352-2175054b5d24")) (pin "2" (uuid "a9e22de3-df40-4da9-b387-d3fba31a2253")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D65") (unit 1))))) 
 
 (wire (pts 
 
@@ -4366,7 +4496,9 @@
 
 (property "Sim.Device" "D" (at 82.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 82.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c0ed2c1f-04ec-469a-902f-d49b720e9d56")) (pin "2" (uuid "67434952-ef05-49ec-a51d-d9f7bb1ed1c5")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D66") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 82.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 82.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c0ed2c1f-04ec-469a-902f-d49b720e9d56")) (pin "2" (uuid "67434952-ef05-49ec-a51d-d9f7bb1ed1c5")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D66") (unit 1))))) 
 
 (wire (pts 
 
@@ -4428,7 +4560,9 @@
 
 (property "Sim.Device" "D" (at 95.25 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 95.25 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ffdea080-29a3-493a-8f45-7eace92cf01a")) (pin "2" (uuid "0e4ed23c-55c3-48b9-99a0-986ac99288f8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D67") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 95.25 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 95.25 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ffdea080-29a3-493a-8f45-7eace92cf01a")) (pin "2" (uuid "0e4ed23c-55c3-48b9-99a0-986ac99288f8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D67") (unit 1))))) 
 
 (wire (pts 
 
@@ -4490,7 +4624,9 @@
 
 (property "Sim.Device" "D" (at 107.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 107.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "634326ee-45d7-4d61-81ca-d91ff72eddf0")) (pin "2" (uuid "e0ff5c08-f651-449e-938d-ec2a5b9803cc")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D68") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 107.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 107.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "634326ee-45d7-4d61-81ca-d91ff72eddf0")) (pin "2" (uuid "e0ff5c08-f651-449e-938d-ec2a5b9803cc")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D68") (unit 1))))) 
 
 (wire (pts 
 
@@ -4552,7 +4688,9 @@
 
 (property "Sim.Device" "D" (at 120.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 120.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "03814077-7c57-4b44-aff3-59d4d339dead")) (pin "2" (uuid "9d31a6d4-532c-42f3-afc3-6d551d16fd50")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D69") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 120.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 120.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "03814077-7c57-4b44-aff3-59d4d339dead")) (pin "2" (uuid "9d31a6d4-532c-42f3-afc3-6d551d16fd50")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D69") (unit 1))))) 
 
 (wire (pts 
 
@@ -4614,7 +4752,9 @@
 
 (property "Sim.Device" "D" (at 133.35 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 133.35 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "21c91c2d-53fe-4925-ba5c-37d8a2f40354")) (pin "2" (uuid "5a8757bb-8177-4a5b-a0bb-8c6ed665fbc4")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D70") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 133.35 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 133.35 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "21c91c2d-53fe-4925-ba5c-37d8a2f40354")) (pin "2" (uuid "5a8757bb-8177-4a5b-a0bb-8c6ed665fbc4")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D70") (unit 1))))) 
 
 (wire (pts 
 
@@ -4676,7 +4816,9 @@
 
 (property "Sim.Device" "D" (at 146.05 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 146.05 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e3c24ac8-b72a-4d70-87cd-e138cc5ea0ac")) (pin "2" (uuid "4e2f4f0e-ad74-43cc-9651-93cd7a1fbb03")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D71") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 146.05 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 146.05 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e3c24ac8-b72a-4d70-87cd-e138cc5ea0ac")) (pin "2" (uuid "4e2f4f0e-ad74-43cc-9651-93cd7a1fbb03")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D71") (unit 1))))) 
 
 (wire (pts 
 
@@ -4738,7 +4880,9 @@
 
 (property "Sim.Device" "D" (at 158.75 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 158.75 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3b950204-9871-4cae-8f3c-dd145e6a2d8b")) (pin "2" (uuid "2b11b1c2-8c4c-4bce-93a4-55dcae541b51")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D72") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 158.75 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 158.75 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3b950204-9871-4cae-8f3c-dd145e6a2d8b")) (pin "2" (uuid "2b11b1c2-8c4c-4bce-93a4-55dcae541b51")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D72") (unit 1))))) 
 
 (wire (pts 
 
@@ -4800,7 +4944,9 @@
 
 (property "Sim.Device" "D" (at 171.45 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 171.45 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "26e5d53b-b991-44b5-ba8e-0024a91ae137")) (pin "2" (uuid "da87871b-ac08-4a5f-a75f-7f2f958143cf")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D73") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 171.45 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 171.45 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "26e5d53b-b991-44b5-ba8e-0024a91ae137")) (pin "2" (uuid "da87871b-ac08-4a5f-a75f-7f2f958143cf")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D73") (unit 1))))) 
 
 (wire (pts 
 
@@ -4862,7 +5008,9 @@
 
 (property "Sim.Device" "D" (at 184.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 184.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ac144db1-6aba-4086-961a-a781fadd639f")) (pin "2" (uuid "95e8ed64-9d23-445e-a3b0-0bdcb9b1e240")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D74") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 184.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 184.15 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "ac144db1-6aba-4086-961a-a781fadd639f")) (pin "2" (uuid "95e8ed64-9d23-445e-a3b0-0bdcb9b1e240")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D74") (unit 1))))) 
 
 (wire (pts 
 
@@ -4924,7 +5072,9 @@
 
 (property "Sim.Device" "D" (at 196.85 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 196.85 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c8947c84-67e7-4410-a898-040eceb33594")) (pin "2" (uuid "1782276f-af70-46cd-9605-d4a23ffada8b")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D75") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 196.85 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 196.85 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "c8947c84-67e7-4410-a898-040eceb33594")) (pin "2" (uuid "1782276f-af70-46cd-9605-d4a23ffada8b")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D75") (unit 1))))) 
 
 (wire (pts 
 
@@ -4986,7 +5136,9 @@
 
 (property "Sim.Device" "D" (at 209.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 209.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "caab9cca-5d4e-4aa7-97c4-7b04d2446844")) (pin "2" (uuid "3a962726-515f-4b2b-aaab-ec37bef8d851")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D76") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 209.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 209.55 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "caab9cca-5d4e-4aa7-97c4-7b04d2446844")) (pin "2" (uuid "3a962726-515f-4b2b-aaab-ec37bef8d851")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D76") (unit 1))))) 
 
 (wire (pts 
 
@@ -5048,7 +5200,9 @@
 
 (property "Sim.Device" "D" (at 234.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 234.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6999b24c-224d-44c3-bed3-7ddf59b6f8d0")) (pin "2" (uuid "446954a4-e9cf-480a-bee2-feb44431abb7")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D77") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 234.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 234.95 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "6999b24c-224d-44c3-bed3-7ddf59b6f8d0")) (pin "2" (uuid "446954a4-e9cf-480a-bee2-feb44431abb7")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D77") (unit 1))))) 
 
 (wire (pts 
 
@@ -5110,7 +5264,9 @@
 
 (property "Sim.Device" "D" (at 247.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 247.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3fb3ee99-7642-40d8-a950-5e7f27f57236")) (pin "2" (uuid "f115ea31-7882-49cb-8bdf-e5fc0445d2db")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D78") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 247.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 247.65 113.03 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "3fb3ee99-7642-40d8-a950-5e7f27f57236")) (pin "2" (uuid "f115ea31-7882-49cb-8bdf-e5fc0445d2db")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D78") (unit 1))))) 
 
 (wire (pts 
 
@@ -5172,7 +5328,9 @@
 
 (property "Sim.Device" "D" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "68f27859-65b0-4858-9f9c-c0d33db573a4")) (pin "2" (uuid "9269a3f9-5d8a-492c-acb6-e7d8e4a70599")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D79") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 57.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "68f27859-65b0-4858-9f9c-c0d33db573a4")) (pin "2" (uuid "9269a3f9-5d8a-492c-acb6-e7d8e4a70599")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D79") (unit 1))))) 
 
 (wire (pts 
 
@@ -5236,7 +5394,9 @@
 
 (property "Sim.Device" "D" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "971d334a-4b45-4886-bc0c-5f34f6ae50c3")) (pin "2" (uuid "b1b04bd0-7a05-47aa-ab8a-5e54f1a393bd")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D80") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 69.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "971d334a-4b45-4886-bc0c-5f34f6ae50c3")) (pin "2" (uuid "b1b04bd0-7a05-47aa-ab8a-5e54f1a393bd")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D80") (unit 1))))) 
 
 (wire (pts 
 
@@ -5298,7 +5458,9 @@
 
 (property "Sim.Device" "D" (at 82.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 82.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "505afda3-35d6-4c6e-be26-b0e62a140fb0")) (pin "2" (uuid "ee4037fd-5bd9-4372-9b7f-58f13424084e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D81") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 82.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 82.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "505afda3-35d6-4c6e-be26-b0e62a140fb0")) (pin "2" (uuid "ee4037fd-5bd9-4372-9b7f-58f13424084e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D81") (unit 1))))) 
 
 (wire (pts 
 
@@ -5360,7 +5522,9 @@
 
 (property "Sim.Device" "D" (at 107.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 107.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "01bed0de-38d1-4827-be3c-dd3328cb221b")) (pin "2" (uuid "a38be7bc-0194-438e-9d60-aba7f895a1a8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D82") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 107.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 107.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "01bed0de-38d1-4827-be3c-dd3328cb221b")) (pin "2" (uuid "a38be7bc-0194-438e-9d60-aba7f895a1a8")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D82") (unit 1))))) 
 
 (wire (pts 
 
@@ -5422,7 +5586,9 @@
 
 (property "Sim.Device" "D" (at 146.05 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 146.05 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8bdf9924-561f-49c3-bea1-d31b0187a2bf")) (pin "2" (uuid "980a613a-1149-4338-885e-2c7ef7fb7a3e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D83") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 146.05 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 146.05 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "8bdf9924-561f-49c3-bea1-d31b0187a2bf")) (pin "2" (uuid "980a613a-1149-4338-885e-2c7ef7fb7a3e")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D83") (unit 1))))) 
 
 (wire (pts 
 
@@ -5484,7 +5650,9 @@
 
 (property "Sim.Device" "D" (at 171.45 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 171.45 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "284b5fdc-c5cd-4253-abfa-b571fd3e7eb3")) (pin "2" (uuid "88e0aeb8-a19a-46d1-a9a7-9f0c7d27b255")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D84") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 171.45 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 171.45 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "284b5fdc-c5cd-4253-abfa-b571fd3e7eb3")) (pin "2" (uuid "88e0aeb8-a19a-46d1-a9a7-9f0c7d27b255")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D84") (unit 1))))) 
 
 (wire (pts 
 
@@ -5546,7 +5714,9 @@
 
 (property "Sim.Device" "D" (at 184.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 184.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "11de3860-aefa-48b3-a364-8d3fbcac2ce3")) (pin "2" (uuid "22932f0b-ffc8-41f1-9109-3ea572972162")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D85") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 184.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 184.15 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "11de3860-aefa-48b3-a364-8d3fbcac2ce3")) (pin "2" (uuid "22932f0b-ffc8-41f1-9109-3ea572972162")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D85") (unit 1))))) 
 
 (wire (pts 
 
@@ -5608,7 +5778,9 @@
 
 (property "Sim.Device" "D" (at 196.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 196.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bd16d1e7-5ff2-4030-b0cb-63941aad20eb")) (pin "2" (uuid "fa04d2a1-2605-4cd9-a567-771450b9a29f")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D86") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 196.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 196.85 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "bd16d1e7-5ff2-4030-b0cb-63941aad20eb")) (pin "2" (uuid "fa04d2a1-2605-4cd9-a567-771450b9a29f")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D86") (unit 1))))) 
 
 (wire (pts 
 
@@ -5670,7 +5842,9 @@
 
 (property "Sim.Device" "D" (at 209.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 209.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0dbd25a9-0ae9-41c5-9cac-cf1b56247b74")) (pin "2" (uuid "0e397516-0048-4010-8957-fa4f4c4b3077")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D87") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 209.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 209.55 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "0dbd25a9-0ae9-41c5-9cac-cf1b56247b74")) (pin "2" (uuid "0e397516-0048-4010-8957-fa4f4c4b3077")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D87") (unit 1))))) 
 
 (wire (pts 
 
@@ -5732,7 +5906,9 @@
 
 (property "Sim.Device" "D" (at 222.25 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 222.25 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "aabd90ad-acf8-4b93-ac4f-aac6cea55047")) (pin "2" (uuid "47117176-95de-4af5-b464-cdf4de3a5d13")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D88") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 222.25 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 222.25 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "aabd90ad-acf8-4b93-ac4f-aac6cea55047")) (pin "2" (uuid "47117176-95de-4af5-b464-cdf4de3a5d13")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D88") (unit 1))))) 
 
 (wire (pts 
 
@@ -5794,7 +5970,9 @@
 
 (property "Sim.Device" "D" (at 234.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 234.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "44d4a1ff-cba4-4c03-973e-d593b53f8741")) (pin "2" (uuid "bb2767a8-bf53-4631-831e-016b983b6309")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D89") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 234.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 234.95 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "44d4a1ff-cba4-4c03-973e-d593b53f8741")) (pin "2" (uuid "bb2767a8-bf53-4631-831e-016b983b6309")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D89") (unit 1))))) 
 
 (wire (pts 
 
@@ -5856,7 +6034,9 @@
 
 (property "Sim.Device" "D" (at 247.65 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) 
 
-(property "Sim.Pins" "1=K 2=A" (at 247.65 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e75e5d6a-ab84-4f1c-82bb-a018cbd8494c")) (pin "2" (uuid "4e0c8917-bc7f-4464-ad79-87a2c8f85914")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D90") (unit 1))))) 
+(property "Sim.Pins" "1=K 2=A" (at 247.65 133.35 0) (effects (font (size 1.27 1.27)) (hide yes)))
+
+(property "LCSC" "C81598" (at 247.65 133.35 0) (effects (font (size 1.27 1.27)) (hide yes))) (pin "1" (uuid "e75e5d6a-ab84-4f1c-82bb-a018cbd8494c")) (pin "2" (uuid "4e0c8917-bc7f-4464-ad79-87a2c8f85914")) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "D90") (unit 1))))) 
 
 (wire (pts 
 
@@ -5878,7 +6058,7 @@
 
 (xy 254.0 137.16)) (stroke (width 0) (type default)) (uuid ae607bbf-e04e-463b-bb61-a9f97e289aa0)) 
 
-(symbol (lib_id "Mechanical:SW_stab") (at 25.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "d998399a-4ad5-4d3e-961c-5af1bfecf99d") 
+(symbol (lib_id "Mechanical:SW_stab") (at 25.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "d998399a-4ad5-4d3e-961c-5af1bfecf99d") 
 
 (property "Reference" "ST34" (at 31.75 159.5729 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -5890,7 +6070,7 @@
 
 (property "Description" "Switch stabilizer" (at 25.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "ST34") (unit 1))))) 
 
-(symbol (lib_id "Mechanical:SW_stab") (at 45.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "fe9149ec-c865-46a8-936e-9ed706993c6d") 
+(symbol (lib_id "Mechanical:SW_stab") (at 45.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "fe9149ec-c865-46a8-936e-9ed706993c6d") 
 
 (property "Reference" "ST63" (at 51.75 159.5729 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -5902,7 +6082,7 @@
 
 (property "Description" "Switch stabilizer" (at 45.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "ST63") (unit 1))))) 
 
-(symbol (lib_id "Mechanical:SW_stab") (at 65.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "4705994a-fb2d-4738-8819-ff48d66336f1") 
+(symbol (lib_id "Mechanical:SW_stab") (at 65.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "4705994a-fb2d-4738-8819-ff48d66336f1") 
 
 (property "Reference" "ST65" (at 71.75 159.5729 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -5914,7 +6094,7 @@
 
 (property "Description" "Switch stabilizer" (at 65.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "ST65") (unit 1))))) 
 
-(symbol (lib_id "Mechanical:SW_stab") (at 85.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "aa6284ad-e616-4882-97b7-b357a04c8a19") 
+(symbol (lib_id "Mechanical:SW_stab") (at 85.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "aa6284ad-e616-4882-97b7-b357a04c8a19") 
 
 (property "Reference" "ST82" (at 91.75 159.5729 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
@@ -5926,7 +6106,7 @@
 
 (property "Description" "Switch stabilizer" (at 85.4 160.97 0) (effects (font (size 1.27 1.27)) (hide yes))) (instances (project "v3_amoled_90key" (path "/8d8685d3-ce5f-46d3-89d6-34026fa0a233/b3b938a1-3ab9-4247-a09e-47b32f8a71e1" (reference "ST82") (unit 1))))) 
 
-(symbol (lib_id "Mechanical:SW_stab") (at 105.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "a1978468-fe55-40a2-a2fa-7e30e6df2725") 
+(symbol (lib_id "Mechanical:SW_stab") (at 105.4 160.97 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (fields_autoplaced yes) (uuid "a1978468-fe55-40a2-a2fa-7e30e6df2725") 
 
 (property "Reference" "ST83" (at 111.75 159.5729 0) (effects (font (size 1.27 1.27)) (justify left))) 
 
