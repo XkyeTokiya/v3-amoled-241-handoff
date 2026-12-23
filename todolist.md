@@ -45,7 +45,7 @@ DRC + 供电/ESD/差分线复核 + 3D/结构干涉检查（KiCad + Konnect + Ble
 - [x] 开启 KiCad IPC API（`编辑 → 首选项 → 插件 → 启用 KiCad API`）
 - [x] 部署并验证 `Konnect-EDA v0.25.0` MCP Server（Antigravity 已连上 `ipc:///tmp/kicad/api.sock`）
 - [x] 安装 KiCad PCM 插件：`Konnect`、`JLCPCB Tools`、`Fabrication Toolkit`、`kbplacer`
-- [x] 创建独立 KiCad 工程目录（[hardware/main-pcb/](file:///kiyodata/Projects/90-system-config-workspace/projects/custom-keyboard/v3-amoled-241-handoff/hardware/main-pcb/)），并执行 `git init` 建立版本管理（已提交初始 checkpoint；**每次让 AI 批量改板前先 commit 一次**）
+- [x] 创建 KiCad 工程目录（[hardware/main-pcb/](./hardware/main-pcb/)），并已纳入主仓库直接版本管理（**每次让 AI 批量改板前先 commit 一次**）
 - [ ] （可选）如后续要做副屏转接小板，单独建 `hardware/amoled-adapter/` 工程，与主 PCB 解耦
 - [ ] 配置 `JLCPCB Tools` 首次拉取 LCSC 物料库（若直连超时，带代理环境变量启动 `kicad`）
 
@@ -64,8 +64,8 @@ DRC + 供电/ESD/差分线复核 + 3D/结构干涉检查（KiCad + Konnect + Ble
 - [ ] **拍板铝桥 `14.64 mm` 净空方案**：
   - [x] 已拍板：主板靠近铝桥边缘**预留 `RGB` 扩展焊盘 / 小座子（`5V / GND / DOUT`，默认 DNP）**——后续做真发光 `SK6812` 灯条可直接焊线，做黄铜铭牌或留白则不贴片零冲突
 - [ ] **确认屏幕连接与走线方式**：
-  - [x] 已拍板（结合 `0.89 mm` 隔墙余量与 `+5.65 mm` 限高）：**主走“主板竖边双接口”**——
-    1. `SH1.0 4-pin`（UART）直连屏幕右侧原装 `UART (SH1.0)` 口，穿过 `Y ∈ [-36, -16]` 隔墙缺口；
+  - [x] 已拍板（结合 `0.89 mm` 隔墙余量与 `+5.65 mm` 限高）：**主走“主板左翼下沿双接口（`J2`/`J3`）”**——
+    1. `J2`（`SH1.0 4-pin` UART，位于 `B.Cu (-5.3, 36.8)`）直连屏幕右侧原装 `UART (SH1.0)` 口（与屏幕同处左腔，无需穿过 `Y ∈ [-36, -16]` 隔墙缺口）；
     2. `SH1.0 4-pin`（USB：`5V / D- / D+ / GND`）接屏幕左侧 `34-pin` 的 `5V / GND / 19(D-) / 20(D+)`（使用低矮 **90° 弯针/扁平软线**，严禁竖插杜邦母座；完全避开右侧距隔墙仅 `0.89 mm` 的 `USB-C` 口）
 - [ ] **复核金属外壳射频与加工公差**：
   - [ ] 视窗单边公差由 `0.25 mm` 按 CNC 阳极膜厚放宽至 `0.30–0.50 mm`
@@ -74,12 +74,12 @@ DRC + 供电/ESD/差分线复核 + 3D/结构干涉检查（KiCad + Konnect + Ble
 ---
 
 ### 阶段 2：定位板与 90 键矩阵底稿
-- [x] 使用 [reference/kle_v3_90key.json](./reference/kle_v3_90key.json) 导入 `ai03 Plate Generator`，导出倒 L 型定位板 DXF（已备份到 [hardware/plate/plate_v3_90key_raw.dxf](./hardware/plate/plate_v3_90key_raw.dxf)，注意后续需落实下方 4 项必改细节）
-- [ ] 在定位板 / 外框草案中落实 **4 项必改细节**：
-  - [ ] `M4` 下方倒 L 内拐角加 **`R2–R3 mm` 圆角**
-  - [ ] 增加左上 `M1–M4` 悬臂区支撑（螺丝孔或硅胶耳）
-  - [ ] 核对 5 颗 `2u` 卫星轴（`Backspace`、`Enter`、`LShift`、`Space_L`、`Space_M`），重点检查 **`LShift 2.25u`** 与竖直内边及 `1.80 mm` 内隔墙间距
-  - [ ] 主 PCB 外框相对定位板内缩 **`0.5–1.0 mm`**
+- [x] 使用 [reference/kle_v3_90key.json](./reference/kle_v3_90key.json) 导入 `ai03 Plate Generator`，导出倒 L 型定位板原始稿（[hardware/plate/plate_v3_90key_raw.dxf](./hardware/plate/plate_v3_90key_raw.dxf)）并整理生成终稿 [hardware/plate/plate_v3_90key_final.dxf](./hardware/plate/plate_v3_90key_final.dxf)
+- [x] 在定位板终稿 / 主 PCB 外框中落实 **4 项必改细节**（待 STEP→Blender 做最终 3D 复核）：
+  - [x] `M4` 下方倒 L 内拐角已加 **`R2.5 mm` 圆角**
+  - [x] 已在定位板与 PCB 同步增加 8 颗 `Ø2.2 mm` 安装孔（含左上 `M1–M4` 悬臂 `MH1/MH2`，偏差 `0.000 mm`；待外壳落位螺柱并核对 Top Mount 装配孔径）
+  - [x] 已初核 5 颗 `2u` 卫星轴（`LShift 2.25u` 左侧座距 PCB 竖边约 `5.13 mm`、距隔墙约 `6.26 mm`）
+  - [x] 主 PCB 外框相对定位板四边内缩 **`0.825–0.836 mm`**（满足 `0.5–1.0 mm` 规范）
 - [x] 用 `editor.keyboard-tools.xyz` 导入 `kle_v3_90key.json` 生成 KiCad 初始工程并已迁入 `hardware/main-pcb/`（含 `90` 键 `Hotswap Kailh MX`、`90× D_SOD-123`、`90× SK6812MINI-E Reverse Mount`、`90× C_0603`、`5× Stabilizer_2.00u`、`109` 条预布线；ERC 仅剩预期的 `LEDIN/VCC/GND` 3 项未接驱动提示）
 - [x] **最终确定矩阵拓扑**（物理 6 行实际键数为 `18 / 17 / 15 / 14 / 14 / 12`）：
   - [x] 已拍板：**`6×18` 直观矩阵（`24` GPIO）**，物理行列 1:1 映射、最稳最易排查（与 `editor.keyboard-tools.xyz` 默认输出一致）
@@ -111,28 +111,26 @@ DRC + 供电/ESD/差分线复核 + 3D/结构干涉检查（KiCad + Konnect + Ble
 ---
 
 ### 阶段 4：LCSC 选型与封装核对
-- [ ] 在 `JLCPCB Tools`（或立创商城）中为所有 SMT 贴片器件绑定 **真实有效的 LCSC 编号**（优先基础库以省换料费）
+- [x] 已为全部 **`314` 颗 SMT 贴片器件**绑定 LCSC 料号并同步至 PCB 与原理图（详见 [hardware/main-pcb/BOM_LCSC_DRAFT.md](./hardware/main-pcb/BOM_LCSC_DRAFT.md)，优先基础库）
 - [ ] 区分 **机贴（SMT）** 与 **手焊 / 后焊（DNP in SMT 或仅焊孔）**：
-  - [ ] 机贴：`RP2040` 周边、阻容、`1N4148W`、`SK6812 MINI-E`（反贴确认）、`SL2.1A`、`USBLC6-2SC6`、`SH1.0` 等
-  - [ ] 确认凯华热插拔轴座、子板座等是否由嘉立创贴装还是自己手焊
+  - [x] 机贴清单已归入 `B.Cu` 单面 SMT：`RP2040` 周边、阻容、`1N4148W`、`SK6812 MINI-E`（反贴）、`SL2.1A`、`USBLC6-2SC6`、`J1–J3`（`J4` 已标 `DNP`）
+  - [ ] 确认凯华热插拔轴座是否交嘉立创机贴或自己手焊，并将 `J5` 改为纯焊盘或 `DNP`
 - [ ] 核对所有自建/第三方封装的 1 脚标识与焊盘尺寸（尤其是 `SK6812 MINI-E` 镂空开窗、`SH1.0` 线序、卫星轴定位孔）
 
 ---
 
 ### 阶段 5：四层 PCB 布局、布线与 DRC
-- [ ] **叠层与设计规则（嘉立创 4 层 `1.6 mm` FR-4 沉金）**：
-  - [ ] 设置叠层：`F.Cu`（信号/矩阵） / `In1.Cu`（完整 `GND` 平面） / `In2.Cu`（`5V` / 电源平面） / `B.Cu`（信号/RGB/轴座焊盘）
-  - [ ] 按嘉立创四层板工艺能力设置线宽/线距/过孔规则（`Net Classes`：USB 差分、电源 `5V/3V3`、普通信号）
-- [ ] **结构导入与对齐**：
-  - [ ] 导入倒 L 型板框（含 `R2–R3 mm` 内拐角圆角、relative to plate 内缩 `0.5–1.0 mm`）
-  - [ ] 放置并锁定固定孔、卫星轴孔、USB/UART 出线口禁布区
-  - [ ] 用 `kbplacer` / 导入工程锁死 90 颗轴座、二极管、RGB 位置
-- [ ] **核心器件摆放与布线**：
-  - [ ] 集中摆放 `RP2040`、`SL2.1A` 与晶振（晶振紧贴芯片、下方避免高速跨分割）
-  - [ ] USB 2.0 差分线（子板 → `SL2.1A` → `RP2040` / 屏幕接口）尽量等长、短直、参考完整 `GND` 层
-  - [ ] `5V` RGB 主干与屏幕供电走粗铜皮/电源层，多打过孔降低压降
-  - [ ] 完成矩阵行列走线与 `SK6812` 数据菊花链走线
-  - [ ] 添加板名、版本号、日期、`SH1.0` 线序丝印（避免被轴座/元器件遮挡）
+- [x] **叠层与设计规则（嘉立创 4 层 `1.6 mm` FR-4 沉金）**：
+  - [x] 已设置叠层：`F.Cu`（信号/矩阵） / `In1.Cu`（完整 `GND` 平面） / `In2.Cu`（`VCC/+5V_MAIN` 电源平面） / `B.Cu`（全部 SMT 器件/RGB/轴座焊盘）
+  - [x] 已配置 `Net Classes`（`Default`、`GND`、`Power_3V3`、`Power_5V`、`USB_Diff`；打样前需复核 `USB_Diff` 90 Ω 阻抗线宽）
+- [x] **结构导入与对齐**：
+  - [x] 已导入倒 L 型板框（`R2.5 mm` 内圆角、四边内缩 `0.825–0.836 mm`）
+  - [x] 已放置 8 颗 M2 安装孔（`MH1–MH8`）与 5 颗卫星轴孔
+  - [x] 已锁死 90 颗轴座、二极管、RGB 与去耦电容位置
+- [ ] **核心器件摆放与布线（初版 4 层全连通布线已完成，待专项整改）**：
+  - [x] 已完成 `B.Cu` 单面核心件摆放与初版全连通布线（`2786` 段走线、`803` 过孔、`In1.Cu`/`In2.Cu` 铺铜，0 未连网络）
+  - [ ] 整改关键走线：手动短直重布 `Y1` 晶振、`+1V1` 内核电源、USB 2.0 差分对（同层+等长+90 Ω），并推开距 `SK6812` 铣槽 `< 0.20 mm` 的 `F.Cu` 行线
+  - [ ] 补齐板名、版本号、日期丝印并清理丝印压铜/重叠/出板边（`J1–J3` 线序丝印已添加）
 - [ ] **DRC 与干涉复核**：
   - [ ] 执行铺铜重建（`B`）与 KiCad DRC（`kicad-cli pcb drc`），清零未连接飞线、短路、间距错误
   - [ ] 导出 KiCad 3D 模型（STEP）导入 Blender，与外壳 / 屏幕 / `1.80 mm` 隔墙 / `LShift` 卫星轴做最终干涉复核

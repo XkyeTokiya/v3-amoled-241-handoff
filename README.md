@@ -1,7 +1,7 @@
 # 90 键定制键盘 v3（AMOLED-2.41 压框藏边版）单一事实来源
 
-> 更新日期：2026-12-23  
-> 阶段状态：**第一轮结构与外观验证完成 + 电子架构定案**（待实物到货卡尺复测、`kle_v3_90key.json` 导出矩阵与定位板、绘制四层 PCB 原理图及打样）  
+> 更新日期：2026-12-24  
+> 阶段状态：**结构外观定稿 + 定位板终稿、原理图、314 颗 LCSC 选型与四层 PCB 初版布线完成**（待实物卡尺复测、PCB 审查缺陷整改及 STEP→Blender 干涉闭环后打样）  
 > 核心主文件：[custom_keyboard_amoled_covered_bezel.blend](./custom_keyboard_amoled_covered_bezel.blend)  
 > 配列输入基准：[reference/kle_v3_90key.json](./reference/kle_v3_90key.json)（已去 `M11/M12`，`M1–M4` 相对主区左移 `2.00 mm`）
 
@@ -27,6 +27,9 @@
 | 文件 / 子目录 | 说明 |
 | --- | --- |
 | [README.md](./README.md) | **单一事实来源**（结构、干涉、电子架构、软硬件分工与待办） |
+| [todolist.md](./todolist.md) | 分阶段开发工作流与 TODO 进度追踪 |
+| [hardware/plate/plate_v3_90key_final.dxf](./hardware/plate/plate_v3_90key_final.dxf) | **90 键倒 L 定位板终稿 DXF**（含 `R2.5 mm` 内圆角与 8 颗 `Ø2.2 mm` M2 安装孔） |
+| [hardware/main-pcb/](./hardware/main-pcb/) | **四层主 PCB KiCad 10 工程**（原理图、4 层 PCB、`PINOUT.md`、`BOM_LCSC_DRAFT.md`） |
 | [custom_keyboard_amoled_covered_bezel.blend](./custom_keyboard_amoled_covered_bezel.blend) | **当前定稿 Blender 工程**（压框藏边上盖、顶底同材质、掏空底壳、4×M2 螺柱、1.8 mm 隔墙、主 PCB、32×4 mm 灯条，已打包贴图） |
 | [reference/kle_v3_90key.json](./reference/kle_v3_90key.json) | **当前有效 90 键 KLE 输入**（已删 `M11/M12`，左区与主区间距由 `0.25u` 增至 `0.354987u`，对应 `M1–M4` 左移 `2.00 mm`，零负坐标，可直接导入 Plate/KiCad） |
 | [reference/kle_normalized.json](./reference/kle_normalized.json) | 早期 **92 键** 归零版 KLE（仅留档追溯，**勿直接用于生产**） |
@@ -57,7 +60,7 @@
 | 正面玻璃外轮廓 | `44.72 × 61.56`（`R1.00`） | 裸板尺寸 |
 | 有效显示 / 触控区（AA） | `37.22 × 49.65` | 比例约 `3:4` |
 | 玻璃盖板厚度 | `0.70` | 上盖下沉 `0.80 mm`（建议范围 `0.5–1.0 mm`）防误触 |
-| 整板最大厚度 | `11.50`（含 `34-pin` 排母） | 背面常规端子台阶厚 `6.00` |
+| 整板最大厚度 | `11.50`（含 `34-pin` 排母） | 背面常规端子台阶厚 `6.00`（官方图纸读数，待到货卡尺复测） |
 | 4 颗固定孔（M2.00） | 孔距 `36.50 × 51.00` | 理论居中：左右边距 `4.11`，上下边距 `5.28`（**注意**：官方图纸左下孔标 `5.28`、右下孔标 `5.18`，存在 `0.10 mm` 标注差异，到货后用卡尺复测） |
 
 - **接口长边与 180° 摆位**：开发板绕 Z 轴水平旋转 `180°`，使 **`Type-C`、I²C (`SH1.0`)、UART (`SH1.0`)、以及 `RTC` 与 `BAT` 两个白色端子**均朝右（`+X`）面向键盘内腔（避免顶死左外框）；`PWR / BOOT / RST` 三颗侧按微动位于短边（旋转后朝上靠近铝桥下侧）；固件中开启显示与触控坐标 `180°` 翻转。
@@ -94,7 +97,7 @@
 | PCB 顶面 → 定位板顶面 | **`5.00`** | MX 标准间距 `3.50` + `1.50` 定位板 |
 | 上盖遮轴包边（`shroud_above_plate_mm`） | **`6.00`** | 定位板顶面 `local Z = -6.00` |
 | 玻璃下沉台阶（`amoled_recess_mm`） | **`0.80`** | 玻璃顶面 `local Z = -0.80` |
-| 屏幕玻璃面 → PCB 背面（待卡尺复核） | **`5.10`**（暂估） | 属性名 `amoled_glass_to_pcb_back_mm` |
+| 屏幕玻璃面 → PCB 背面（待卡尺复核） | **`6.00`**（图纸读数基准，原暂估 `5.10`） | 属性名 `amoled_glass_to_pcb_back_mm`（到货实测后锁定） |
 | 左右内隔墙厚度（`partition_wall_mm`） | **`1.80`** | 位于 `X ∈ [-133.03, -131.23]`，`Y ∈ [-36, -16]` 留过线缺口 |
 
 ### 3.3 `AMOLED-2.41` 与左区精确坐标（`Deck_Tilted` 局部系，mm）
@@ -191,7 +194,7 @@ Blender Y = Y_dxf + 56.890  = 56.890 − KLE_cy_u × 19.05
 | 按键与无冲 | 凯华热插拔轴座 + `1N4148W` 二极管 | 物理级真·全键无冲（NKRO） |
 | 逐键灯光 | `SK6812 MINI-E` 反贴 RGB | 单线串联仅占 1 GPIO；嘉立创 SMT 机贴；QMK 限制最大亮度约 `50%` 防过流 |
 | 双芯一线通 | 板载 `SL2.1A` USB 2.0 Hub | 一根 Type-C 同时连接 `RP2040` 与微雪 `ESP32-S3`，支持同时供电、烧录与 PC 通信 |
-| 主副板直连 | 倒 L 竖边预留 `SH1.0 4-pin` UART | 切 Layer / 锁定键状态时毫秒级通知屏幕，无需绕行电脑端 |
+| 主副板直连 | 左翼下沿预留 `SH1.0 4-pin` UART（`J2`）与 USB（`J3`） | 切 Layer / 锁定键状态时毫秒级通知屏幕，无需绕行电脑端 |
 | 接口与供电 | 独立 Type-C 子板（Unified Daughterboard） | 含 `5.1kΩ` CC 下拉电阻 + `USBLC6-2SC6` ESD 保护；RGB 与屏幕 `5V` 走主板粗铜皮直供，不经 Hub 限流 |
 | PCB 工艺 | `1.6 mm` 四层 FR-4 沉金板 | 内层完整 `GND` / `5V` 平面保障 USB 与高频 RGB 抗干扰；交嘉立创打样 + 经济型 SMT |
 
@@ -222,9 +225,9 @@ Blender Y = Y_dxf + 56.890  = 56.890 − KLE_cy_u × 19.05
 ## 6. 待推进任务（Next Steps）
 
 - [ ] **实物卡尺复测**：拿到 `ESP32-S3-Touch-AMOLED-2.41`（确认背面 **`Rev2.0`** 丝印）后，实测“玻璃顶面 → PCB 背面 / 铜柱底端”及四孔上下边距（核对 `5.28` vs `5.18`），更新 `Deck_Tilted["amoled_glass_to_pcb_back_mm"]` 与 `Case_M2_Bosses` 高度。
-- [ ] **结构定型**：最终锁定 `Top Mount` vs `Gasket Mount`（影响 `3.50` / `4.00 mm` 叠层）及左上 `M1–M4` 悬臂支撑结构。
-- [ ] **铝桥功能拍板**：确定 `14.64 mm` 净空最终方案（真发光 `SK6812` 灯条需右开 `~2 mm` 过线槽 / 零走线黄铜或深灰铭牌 / 留白；若改为滚轮或微动需先补 CAD 干涉验证）。
-- [ ] **定位板与公差核对**：用 [reference/kle_v3_90key.json](./reference/kle_v3_90key.json) 导入 `ai03 Plate Generator` 生成倒 L 定位板 DXF；落实 4 项必改细节；视窗单边公差由 `0.25 mm` 按 CNC 阳极膜厚放宽至 `0.30–0.50 mm`；复核金属外壳是否需要为 ESP32-S3 无线功能留射频窗。
-- [ ] **PCB 原理图与引脚规划**：用 `editor.keyboard-tools.xyz` 导入 `kle_v3_90key.json` 生成矩阵底稿，确定矩阵规模（折叠 `6×16` 或 `6×18` / `9×10`），规划 `RP2040` 引脚表并绘制 `RP2040 + SL2.1A + SK6812 + SH1.0 + 子板接口` 完整原理图。
-- [ ] **PCB 布局布线与打样检查**：核对左 Shift 卫星轴避让、`34-pin` 连接方式（禁用竖插杜邦母座）、右侧 `USB-C` `0.89 mm` 距隔墙余量、USB 差分走线、电源粗铜皮及四层叠层后提交嘉立创 SMT。
+- [x] **结构定型（挂载方式）**：已锁定 **`Top Mount`**（`3.50 mm` 叠层）并在定位板/PCB 落地 8 颗 M2 安装孔（含左上 `M1–M4` 悬臂 `MH1/MH2`）；待同步外壳螺柱与 Top Mount 过孔装配细节。
+- [x] **铝桥功能拍板**：已在主板左翼预留 `J4`（`SH1.0 3-pin`，默认 `DNP`）RGB 扩展口，兼容后续发光灯条或黄铜铭牌/留白。
+- [ ] **定位板与外壳公差复核**：`plate_v3_90key_final.dxf` 已生成并落实 4 项必改细节；待按 CNC 阳极膜厚将视窗单边公差由 `0.25 mm` 放宽至 `0.30–0.50 mm`，并确认金属外壳射频窗需求与隔墙顶面高度避让。
+- [x] **PCB 原理图与引脚规划**：已锁定 `6×18` 矩阵并完成 `RP2040 + SL2.1A + SK6812 + SH1.0 + UDB` 完整原理图、ERC 0 Error 与 314 颗 LCSC 料号同步（见 `hardware/main-pcb/PINOUT.md`、`BOM_LCSC_DRAFT.md`）。
+- [ ] **PCB 缺陷整改与打样前闭环**：初版 4 层全连通布线已完成；打样前需整改 SK6812 电平转换、5 V 保险与储能电容、`J5` 排针限高、晶振/`+1V1`/USB 差分重布、LED 开窗铣槽铜距，并完成 STEP→Blender 干涉闭环及嘉立创 SMT 预览核对。
 - [ ] **固件与 UI 开发**：基于 [amoled_dark_ui.png](./amoled_dark_ui.png) 比例开发有线单模版纯黑底 LVGL 界面（移除 `BT 1` 与电池电量占位），开启 `180°` 显示/触摸翻转并按 `Rev2.0` 适配 `GPIO3` 触摸中断。
