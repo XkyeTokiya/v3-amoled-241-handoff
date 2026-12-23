@@ -150,7 +150,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "035886d2-82a4-4989-afd5-51ec78e296f2")
 		(at 190.75 -10.8)
@@ -1614,7 +1614,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "0a73dec1-ad4b-408e-b83f-4417c30137ac")
 		(at 339.5 105.8)
@@ -45735,7 +45735,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "af7eb4ec-2ab8-40ee-aed2-5a62d00567b6")
 		(at 42 -10.8)
@@ -49233,7 +49233,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "c6ca7578-c9d3-4eda-9adb-36bc046bc8be")
 		(at 9.525 -10.8)
@@ -50019,7 +50019,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "d1efce13-6974-46eb-8f82-ce717beadf1b")
 		(at 42 105.8)
@@ -52161,7 +52161,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "d7c9aded-064d-4a18-b6b2-8ae6ca30ff62")
 		(at 339.5 -10.8)
@@ -55188,7 +55188,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "df48b0f3-e825-4cce-8ee8-6a4b536ba6ae")
 		(at 9.525 33.5)
@@ -57330,7 +57330,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole_2.2mm_M2"
+	(footprint "MountingHole:MountingHole_2.2mm_M2"
 		(layer "F.Cu")
 		(uuid "e9beae0a-7aea-4252-85cb-424916806f2e")
 		(at 205 105.8)
