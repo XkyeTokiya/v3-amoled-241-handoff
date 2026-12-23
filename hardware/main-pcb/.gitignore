@@ -1,0 +1,23 @@
+# KiCad local / transient files
+*.kicad_prl
+*.lck
+~*.lck
+_autosave-*
+*-backups/
+.history/
+fp-info-cache
+*-cache.lib
+*.bak
+*.bck
+
+# Logs, reports, autorouter temp
+*.rpt
+*.dsn
+*.ses
+*.erc
+*.drc
+
+# Generated fabrication artifacts (keep tagged releases instead)
+production/
+gerbers/
+*.zip
